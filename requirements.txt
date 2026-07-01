@@ -1,0 +1,5 @@
+# Phone Number Locator — Python dependencies
+# Install with:  pip install -r requirements.txt
+
+phonenumbers>=8.13.0   # Google's libphonenumber port — country, carrier, timezone, validation
+customtkinter>=5.2.0   # Modern Tkinter widgets — the GUI layer
